@@ -1,10 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
-  <!-- [Delete this comment] This file is the main file for the challenge. For the most part, you should be editing this file. -->
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Hero Section | GreatFrontEnd Projects</title>
+    <title>Product Details | GreatFrontEnd Projects</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -12,24 +11,192 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/style.css" />
-
-    <!-- Tailwind CDN allows you to use Tailwind classes immediately in your HTML without any installation steps. 
-      If you're not using Tailwind, you may delete the <script> -->
-    <!-- Get started on Tailwind: https://tailwindcss.com/docs/installation/play-cdn -->
     <script src="https://cdn.tailwindcss.com"></script>
-
     <link rel="icon" href="img/favicon.ico" sizes="any" />
-    <style>
-      /* You may write styles inside this <style> tag or within `css/style.css`. */
-    </style>
   </head>
   <body>
-    <!-- Add your site or application content here -->
-    <h1 class="text-5xl text-center font-semibold pt-20">
-      Hello world! Write your content here.
-    </h1>
+    <!-- Header -->
+    <header class="bg-white border-b border-gray-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-16">
+          <div class="flex items-center">
+            <h1 class="text-xl font-bold text-gray-900">GreatFrontEnd</h1>
+          </div>
+          <nav class="hidden md:flex space-x-8">
+            <a href="#" class="text-gray-600 hover:text-gray-900">Shop</a>
+            <a href="#" class="text-gray-600 hover:text-gray-900">Collections</a>
+            <a href="#" class="text-gray-600 hover:text-gray-900">About</a>
+            <a href="#" class="text-gray-600 hover:text-gray-900">Contact</a>
+          </nav>
+          <div class="flex items-center space-x-4">
+            <button class="p-2 text-gray-600 hover:text-gray-900">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+              </svg>
+            </button>
+            <button class="p-2 text-gray-600 hover:text-gray-900">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
 
-    <!-- Attribute this challenge to yourself! -->
+    <!-- Main Product Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
+        <!-- Product Images -->
+        <div class="space-y-4">
+          <div class="aspect-square bg-gray-100 rounded-lg overflow-hidden">
+            <img id="main-image" src="https://vaqybtnqyonvlwtskzmv.supabase.co/storage/v1/object/public/e-commerce-track-images/autumnal-knitwear/autumnal-knitwear-1.jpg" alt="Product" class="w-full h-full object-cover">
+          </div>
+          <div class="grid grid-cols-4 gap-2">
+            <button class="aspect-square bg-gray-100 rounded-lg overflow-hidden border-2 border-blue-500" onclick="changeImage('https://vaqybtnqyonvlwtskzmv.supabase.co/storage/v1/object/public/e-commerce-track-images/autumnal-knitwear/autumnal-knitwear-1.jpg')">
+              <img src="https://vaqybtnqyonvlwtskzmv.supabase.co/storage/v1/object/public/e-commerce-track-images/autumnal-knitwear/autumnal-knitwear-1.jpg" alt="Thumbnail 1" class="w-full h-full object-cover">
+            </button>
+            <button class="aspect-square bg-gray-100 rounded-lg overflow-hidden border-2 border-transparent hover:border-gray-300" onclick="changeImage('https://vaqybtnqyonvlwtskzmv.supabase.co/storage/v1/object/public/e-commerce-track-images/autumnal-knitwear/autumnal-knitwear-2.jpg')">
+              <img src="https://vaqybtnqyonvlwtskzmv.supabase.co/storage/v1/object/public/e-commerce-track-images/autumnal-knitwear/autumnal-knitwear-2.jpg" alt="Thumbnail 2" class="w-full h-full object-cover">
+            </button>
+            <button class="aspect-square bg-gray-100 rounded-lg overflow-hidden border-2 border-transparent hover:border-gray-300" onclick="changeImage('https://vaqybtnqyonvlwtskzmv.supabase.co/storage/v1/object/public/e-commerce-track-images/autumnal-knitwear/autumnal-knitwear-3.jpg')">
+              <img src="https://vaqybtnqyonvlwtskzmv.supabase.co/storage/v1/object/public/e-commerce-track-images/autumnal-knitwear/autumnal-knitwear-3.jpg" alt="Thumbnail 3" class="w-full h-full object-cover">
+            </button>
+            <button class="aspect-square bg-gray-100 rounded-lg overflow-hidden border-2 border-transparent hover:border-gray-300" onclick="changeImage('https://vaqybtnqyonvlwtskzmv.supabase.co/storage/v1/object/public/e-commerce-track-images/autumnal-knitwear/autumnal-knitwear-1.jpg')">
+              <img src="https://vaqybtnqyonvlwtskzmv.supabase.co/storage/v1/object/public/e-commerce-track-images/autumnal-knitwear/autumnal-knitwear-1.jpg" alt="Thumbnail 4" class="w-full h-full object-cover">
+            </button>
+          </div>
+        </div>
+
+        <!-- Product Details -->
+        <div class="space-y-6">
+          <div>
+            <p class="text-sm text-gray-500 uppercase tracking-wide">Unisex Collection</p>
+            <h2 class="text-3xl font-bold text-gray-900 mt-2">Autumnal Knitwear</h2>
+            <p class="text-gray-600 mt-3">Embrace the cozy elegance of autumn with our premium knitwear collection. Crafted with attention to detail and designed for ultimate comfort.</p>
+          </div>
+
+          <div class="flex items-baseline space-x-2">
+            <span class="text-3xl font-bold text-gray-900">$90</span>
+            <span class="text-lg text-gray-500 line-through">$100</span>
+            <span class="bg-red-100 text-red-800 text-sm font-medium px-2 py-1 rounded">10% OFF</span>
+          </div>
+
+          <!-- Color Selection -->
+          <div>
+            <h3 class="text-sm font-medium text-gray-900 mb-3">Color</h3>
+            <div class="flex space-x-2">
+              <button class="w-10 h-10 rounded-full bg-blue-600 border-2 border-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500" onclick="selectColor('blue')"></button>
+              <button class="w-10 h-10 rounded-full bg-amber-700 border-2 border-gray-300 focus:outline-none focus:ring-2 focus:ring-amber-500" onclick="selectColor('brown')"></button>
+            </div>
+          </div>
+
+          <!-- Size Selection -->
+          <div>
+            <h3 class="text-sm font-medium text-gray-900 mb-3">Size</h3>
+            <div class="grid grid-cols-5 gap-2">
+              <button class="px-4 py-2 border border-gray-300 rounded-md text-sm font-medium hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-blue-500" onclick="selectSize('XS')">XS</button>
+              <button class="px-4 py-2 border border-gray-300 rounded-md text-sm font-medium hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-blue-500" onclick="selectSize('S')">S</button>
+              <button class="px-4 py-2 border border-gray-300 rounded-md text-sm font-medium hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-blue-500" onclick="selectSize('M')">M</button>
+              <button class="px-4 py-2 border border-gray-300 rounded-md text-sm font-medium hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-blue-500" onclick="selectSize('L')">L</button>
+              <button class="px-4 py-2 border border-gray-300 rounded-md text-sm font-medium hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-blue-500" onclick="selectSize('XL')">XL</button>
+            </div>
+          </div>
+
+          <!-- Quantity and Add to Cart -->
+          <div class="flex space-x-4">
+            <div class="flex items-center border border-gray-300 rounded-md">
+              <button class="px-3 py-2 text-gray-600 hover:text-gray-900" onclick="decreaseQuantity()">-</button>
+              <input type="number" id="quantity" value="1" min="1" class="w-16 text-center border-0 focus:ring-0">
+              <button class="px-3 py-2 text-gray-600 hover:text-gray-900" onclick="increaseQuantity()">+</button>
+            </div>
+            <button class="flex-1 bg-blue-600 text-white px-6 py-3 rounded-md font-medium hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500">
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- Product Info Tabs -->
+          <div class="border-t border-gray-200 pt-6">
+            <div class="space-y-6">
+              <div>
+                <h4 class="font-medium text-gray-900 mb-2">Features</h4>
+                <ul class="text-sm text-gray-600 space-y-1">
+                  <li>• Made from 100% organic wool, offering superior warmth and breathability.</li>
+                  <li>• Features intricate cable knit patterns for a classic aesthetic.</li>
+                  <li>• Pre-shrunk to ensure a consistent fit over time.</li>
+                  <li>• Naturally odor-resistant, ideal for repeated use between washes.</li>
+                  <li>• Ribbed cuffs and hem to retain shape and warmth.</li>
+                </ul>
+              </div>
+              
+              <div>
+                <h4 class="font-medium text-gray-900 mb-2">Fabric & Care</h4>
+                <ul class="text-sm text-gray-600 space-y-1">
+                  <li>• Hand wash in lukewarm water with a wool-safe detergent.</li>
+                  <li>• Lay flat to dry to maintain the garment's shape.</li>
+                  <li>• Avoid hanging to prevent stretching.</li>
+                  <li>• Use a wool conditioner occasionally to restore natural oils.</li>
+                </ul>
+              </div>
+
+              <div>
+                <h4 class="font-medium text-gray-900 mb-2">Shipping</h4>
+                <ul class="text-sm text-gray-600 space-y-1">
+                  <li>• Free standard shipping on all orders - no minimum spend required.</li>
+                  <li>• Expedited shipping available at an additional cost.</li>
+                  <li>• Packaged in biodegradable materials to reduce environmental impact.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-50 border-t border-gray-200 mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+          <div>
+            <h3 class="text-lg font-bold text-gray-900">GreatFrontEnd</h3>
+            <p class="text-gray-600 mt-2 text-sm">Creating beautiful, responsive web experiences.</p>
+          </div>
+          <div>
+            <h4 class="text-sm font-medium text-gray-900">Shop</h4>
+            <ul class="mt-2 space-y-1 text-sm text-gray-600">
+              <li><a href="#" class="hover:text-gray-900">New Arrivals</a></li>
+              <li><a href="#" class="hover:text-gray-900">Best Sellers</a></li>
+              <li><a href="#" class="hover:text-gray-900">Sale</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="text-sm font-medium text-gray-900">Help</h4>
+            <ul class="mt-2 space-y-1 text-sm text-gray-600">
+              <li><a href="#" class="hover:text-gray-900">Contact Us</a></li>
+              <li><a href="#" class="hover:text-gray-900">Shipping Info</a></li>
+              <li><a href="#" class="hover:text-gray-900">Returns</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="text-sm font-medium text-gray-900">Connect</h4>
+            <div class="mt-2 flex space-x-4">
+              <a href="#" class="text-gray-600 hover:text-gray-900">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                </svg>
+              </a>
+              <a href="#" class="text-gray-600 hover:text-gray-900">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Credits -->
     <div class="credits">
       A challenge by
       <a
